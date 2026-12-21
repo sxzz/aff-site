@@ -34,7 +34,7 @@
   "devDependencies": {
     "@iconify-json/ri": "^1.2.10",
     "@nolebase/vitepress-plugin-enhanced-readabilities": "^2.21.1",
-    "@sxzz/eslint-config": "^8.9.2",
+    "@sxzz/eslint-config": "^9.0.0",
     "@sxzz/prettier-config": "^2.3.3",
     "@types/node": "^26.6.6",
     "@unocss/eslint-plugin": "^66.12.0",
